@@ -133,7 +133,6 @@ if (modal) {
     });
 }
 
-// ========== LOGIKA FOTO BERTUMPUK (TENTANG) ==========
 // Ambil elemen foto depan dan belakang
 const fotoDepan = document.getElementById('fotoDepan');
 const fotoBelakang = document.getElementById('fotoBelakang');
