@@ -162,3 +162,111 @@
     outline: none;
     border-color: #1C5A8A;
 }
+/* ========== DESAIN TENTANG (FOTO BERTUMPUK) ========== */
+.tentang-section {
+    padding: 80px 0;
+    background: #fff;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.tentang-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.tentang-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.tentang-text p {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Foto Bertumpuk */
+.tentang-image-stack {
+    flex: 1;
+    position: relative;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stack-card {
+    position: absolute;
+    width: 260px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: 5px solid #fff;
+}
+
+.stack-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Posisi Awal */
+.card-depan {
+    z-index: 2;
+    transform: translateY(0) translateX(-30px) rotate(-3deg);
+}
+
+.card-belakang {
+    z-index: 1;
+    transform: translateY(40px) translateX(30px) rotate(3deg);
+    opacity: 0.8;
+}
+
+.stack-card:hover {
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* Kelas 'tukar' saat diklik */
+.card-depan.tukar {
+    z-index: 1;
+    transform: translateY(40px) translateX(30px) rotate(3deg);
+    opacity: 0.8;
+}
+
+.card-belakang.tukar {
+    z-index: 2;
+    transform: translateY(0) translateX(-30px) rotate(-3deg);
+    opacity: 1;
+}
+
+/* Responsive HP */
+@media (max-width: 768px) {
+    .tentang-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .tentang-text {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+    .tentang-text .section-title {
+        text-align: center !important;
+    }
+    .tentang-image-stack {
+        height: 300px;
+        width: 100%;
+    }
+    .card-depan { transform: translateY(0) translateX(-15px) rotate(-3deg); }
+    .card-belakang { transform: translateY(30px) translateX(15px) rotate(3deg); }
+    .card-depan.tukar { transform: translateY(30px) translateX(15px) rotate(3deg); }
+    .card-belakang.tukar { transform: translateY(0) translateX(-15px) rotate(-3deg); }
+}

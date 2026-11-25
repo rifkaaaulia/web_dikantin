@@ -13,26 +13,33 @@
 </head>
 <body>
 
-    <!-- NAVBAR -->
     <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo"><img src="img/logo.png" alt="Logo"></a>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="tentang.html">Tentang Kami</a></li>
-                <li class="dropdown">
-                    <button class="dropdown-btn" style="color: #fff; border-bottom: 2px solid #1C5A8A; padding-bottom: 5px;">Panduan Kantin &#9662;</button>
-                    <div class="dropdown-content">
-                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
-                        <a href="panduan_login.html">Tata Cara Login</a>
-                    </div>
-                </li>
-                <li><a href="menu.html">Menu & Stan</a></li>
-                <li><a href="kontak.html">Kontak & Bantuan</a></li>
-            </ul>
-            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
-        </div>
-    </nav>
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo Dikantin">
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tentang.html" class="active">Tentang Kami</a></li>
+            <li class="dropdown">
+                <button class="dropdown-btn">Panduan Kantin &#9662;</button>
+                <div class="dropdown-content">
+                    <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                    <a href="panduan_login.html">Tata Cara Login</a>
+                </div>
+            </li>
+            <li><a href="menu.html">Menu & Stan</a></li>
+            <li><a href="kontak.html">Kontak & Bantuan</a></li>
+            <li class="nav-btn-mobile">
+                <a href="#" target="_blank" class="btn btn-primary">Pesan Sekarang</a>
+            </li>
+        </ul>
+        <a href="#" target="_blank" class="btn btn-primary nav-btn-desktop">Pesan Sekarang</a>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
 
     <!-- KONTEN PANDUAN -->
     <section class="page-section">

@@ -13,44 +13,57 @@
 </head>
 <body>
 
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="index.html" class="logo">
-                <img src="img/logo.png" alt="Logo Dikantin">
-            </a>
+   <nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo Dikantin">
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tentang.html" class="active">Tentang Kami</a></li>
+            <li class="dropdown">
+                <button class="dropdown-btn">Panduan Kantin &#9662;</button>
+                <div class="dropdown-content">
+                    <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                    <a href="panduan_login.html">Tata Cara Login</a>
+                </div>
+            </li>
+            <li><a href="menu.html">Menu & Stan</a></li>
+            <li><a href="kontak.html">Kontak & Bantuan</a></li>
+            <li class="nav-btn-mobile">
+                <a href="#" target="_blank" class="btn btn-primary">Pesan Sekarang</a>
+            </li>
+        </ul>
+        <a href="#" target="_blank" class="btn btn-primary nav-btn-desktop">Pesan Sekarang</a>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+        <!-- SECTION TENTANG -->
+    <section class="tentang-section">
+        <div class="container tentang-wrapper">
             
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="tentang.html">Tentang Kami</a></li>
-                <!-- Dropdown Panduan -->
-                <li class="dropdown">
-                    <button class="dropdown-btn">Panduan Kantin &#9662;</button>
-                    <!-- Hanya satu div dropdown-content -->
-                    <div class="dropdown-content">
-                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
-                        <a href="panduan_login.html">Tata Cara Login</a>
-                    </div>
-                </li>
-                <li><a href="menu.html">Menu & Stan</a></li>
-                <li><a href="kontak.html">Kontak & Bantuan</a></li>
-                <li class="nav-btn-mobile">
-                    <a href="#" target="_blank" class="btn btn-primary">Pesan Sekarang</a>
-            </ul>
-            <button class="hamburger" id="hamburger">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </nav>
-
-    <section class="page-section">
-        <div class="container">
-            <h2 class="page-title">Tentang Kami</h2>
-            <p class="page-subtitle">Mengenal lebih dekat Dikantin Polije.</p>
-            
-            <div class="content-box">
-                <p>Dikantin adalah platform informasi kuliner kampus Politeknik Negeri Jember (Polije) yang dirancang untuk memudahkan mahasiswa, dosen, dan staf dalam mencari makanan dan minuman favorit.</p>
-                <p>Website ini murni sebagai profil visual. Untuk memesan, kamu akan diarahkan ke aplikasi kantin mobile kami.</p>
+            <!-- Teks Kiri (Lebih Singkat & Padat) -->
+            <div class="tentang-text">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 20px; color: #0B1E36;">Tentang Dikantin</h2>
+                <p>Dikantin adalah platform informasi kuliner kampus Politeknik Negeri Jember (Polije) yang memudahkan mahasiswa melihat daftar menu dan memilih kantin favorit.</p>
+                <p>Website ini murni sebagai <strong>profil visual</strong>. Untuk memesan, kamu akan langsung diarahkan ke aplikasi kantin mobile kami.</p>
+                <a href="#" class="btn btn-primary" style="margin-top: 10px;">Kunjungi Kantin Mobile</a>
             </div>
+
+            <!-- Foto Kanan (Bertumpuk & Bisa Diklik) -->
+            <div class="tentang-image-stack">
+                <!-- Foto Belakang (Awalnya di bawah) -->
+                <div class="stack-card card-belakang" id="fotoBelakang">
+                    <img src="img/kantin-1.jpg" alt="Suasana Kantin 1">
+                </div>
+                <!-- Foto Depan (Awalnya di atas) -->
+                <div class="stack-card card-depan" id="fotoDepan">
+                    <img src="img/hero.jpg" alt="Suasana Kantin 2">
+                </div>
+            </div>
+
         </div>
     </section>
 
