@@ -4,7 +4,6 @@ a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
 
-/* Tombol */
 .btn {
     display: inline-block; padding: 12px 24px; border-radius: 30px;
     font-weight: 600; font-size: 0.95rem; transition: all 0.3s ease;
@@ -12,3 +11,18 @@ ul { list-style: none; }
 }
 .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
 .btn-outline:hover { background: #fff; color: #0B1E36; }
+.btn-primary {
+    background: linear-gradient(180deg, #256B99 0%, #17456B 100%);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(37, 107, 153, 0.3);
+    border: 1px solid #1C5A8A; 
+    border-radius: 30px; 
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(180deg, #2A7BB0 0%, #1A4F7A 100%);
+    box-shadow: 0 6px 20px rgba(37, 107, 153, 0.5);
+    transform: translateY(-2px);
+}

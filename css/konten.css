@@ -1,9 +1,7 @@
-/* ========== DESAIN HALAMAN DALAM ========== */
 .page-section { padding: 60px 0; min-height: 70vh; background: #f4f7fa; }
 .page-title { text-align: center; font-size: 2.5rem; font-weight: 700; color: #0B1E36; margin-bottom: 10px; }
 .page-subtitle { text-align: center; color: #666; margin-bottom: 40px; font-size: 1.1rem; }
 
-/* ========== GRID KANTIN (Halaman Awal) ========== */
 .menu-grid { display: grid; gap: 20px; }
 .kantin-card { background: #fff; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); cursor: pointer; border: 1px solid #eaeaea; transition: 0.3s; display: flex; flex-direction: column; }
 .kantin-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(11, 30, 54, 0.15); border-color: #1C5A8A; }
@@ -12,7 +10,6 @@
 .card-body h3 { font-size: 1rem; color: #0B1E36; margin-bottom: 5px; }
 .kantin-desc { font-size: 0.8rem; color: #777; }
 
-/* ========== PROFIL STAN DETAIL ========== */
 .page-header { background: #f4f7fa; padding: 40px 0 50px; border-bottom: 1px solid #eaeaea; }
 .page-header h1 { font-size: 2.5rem; color: #173B36; margin-bottom: 10px; }
 .page-header p { color: #666; font-size: 1.1rem; }
@@ -27,7 +24,6 @@
 .stan-jam h4 { font-size: 1rem; color: #333; margin-bottom: 5px; }
 .stan-jam p { font-size: 0.9rem; color: #777; margin-bottom: 0; }
 
-/* ========== DAFTAR MENU MAKANAN & MINUMAN ========== */
 .menu-list-section { padding: 50px 0; background: #fff; }
 .section-title { font-size: 1.8rem; color: #0B1E36; margin-bottom: 5px; }
 .menu-category-title { font-size: 1.4rem; color: #173B36; margin: 30px 0 15px; font-weight: 600; }
@@ -38,7 +34,6 @@
 .m-card-info h4 { font-size: 0.95rem; color: #173B36; margin-bottom: 5px; }
 .m-card-info .price { font-weight: 700; color: #1C5A8A; font-size: 0.9rem; }
 
-/* ========== DESAIN TIMELINE (Panduan) ========== */
 .timeline {
     position: relative;
     max-width: 800px;
@@ -46,7 +41,6 @@
     padding: 20px 0;
 }
 
-/* Garis vertikal di tengah (atau kiri) */
 .timeline::before {
     content: '';
     position: absolute;
@@ -97,7 +91,6 @@
 
 .timeline-content p { color: #555; margin: 0; line-height: 1.6; }
 
-/* ========== DESAIN KONTAK ========== */
 .kontak-wrapper {
     display: flex;
     gap: 40px;
@@ -105,7 +98,6 @@
     margin: 0 auto;
 }
 
-/* Bagian Info Kiri */
 .kontak-info {
     flex: 1;
     background: #173B36;
@@ -129,7 +121,6 @@
 .info-item h4 { margin-bottom: 5px; font-size: 1rem; color: #fff; }
 .info-item p { font-size: 0.9rem; opacity: 0.8; margin: 0; }
 
-/* Bagian Form Kanan */
 .kontak-form {
     flex: 1.2;
     background: #fff;
@@ -162,7 +153,7 @@
     outline: none;
     border-color: #1C5A8A;
 }
-/* ========== DESAIN TENTANG (FOTO BERTUMPUK) ========== */
+
 .tentang-section {
     padding: 80px 0;
     background: #fff;
@@ -191,7 +182,6 @@
     line-height: 1.7;
 }
 
-/* Foto Bertumpuk */
 .tentang-image-stack {
     flex: 1;
     position: relative;
@@ -219,7 +209,6 @@
     object-fit: cover;
 }
 
-/* Posisi Awal */
 .card-depan {
     z-index: 2;
     transform: translateY(0) translateX(-30px) rotate(-3deg);
@@ -235,7 +224,6 @@
     box-shadow: 0 15px 40px rgba(0,0,0,0.25);
 }
 
-/* Kelas 'tukar' saat diklik */
 .card-depan.tukar {
     z-index: 1;
     transform: translateY(40px) translateX(30px) rotate(3deg);
@@ -248,7 +236,6 @@
     opacity: 1;
 }
 
-/* Responsive HP */
 @media (max-width: 768px) {
     .tentang-wrapper {
         flex-direction: column;

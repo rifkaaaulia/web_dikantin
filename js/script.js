@@ -1,4 +1,3 @@
-// Toggle Menu Mobile
 const hamburger = document.getElementById('hamburger');
 const navMenu = document.getElementById('navMenu');
 

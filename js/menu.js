@@ -1,5 +1,3 @@
-// ========== DATA SIMULASI PROFIL & MENU STAN ==========
-// Kamu bisa edit data ini untuk setiap kantin
 const dataKantin = {
     1: {
         nama: "Kantin 1",
@@ -46,7 +44,7 @@ const dataKantin = {
     4: {
         nama: "Kantin 4",
         desc: "Menyediakan aneka macam makanan dan minuman dengan cita rasa rumahan yang lezat dan harga yang bersahabat.",
-        gambar: "img/kantin-4.jpg", // Pastikan siapkan gambar stan (lebar)
+        gambar: "img/kantin-4.jpg", 
         makanan: [
             { nama: "Nasi Lalapan Ayam", harga: "Rp 10.000", foto: "img/menu-1.jpg" },
             { nama: "Nasi Orek Telur", harga: "Rp 9.000", foto: "img/menu-2.jpg" },
@@ -62,41 +60,33 @@ const dataKantin = {
             { nama: "Wedang Uwuh", harga: "Rp 5.000", foto: "img/menu-4.jpg" }
         ]
     }
-    // Kamu bisa tambah data Kantin 5 - 10 di sini dengan format yang sama
 };
 
-// ========== LOGIKA JS UNTUK PINDAH VIEW ==========
 const viewDaftar = document.getElementById('daftar-kantin-view');
 const viewDetail = document.getElementById('detail-stan-view');
 
 function bukaKantin(id) {
-    // 1. Ambil data kantin
     const data = dataKantin[id];
     if (!data) {
         alert("Data kantin belum tersedia.");
         return;
     }
 
-    // 2. Sembunyikan daftar, tampilkan detail
     viewDaftar.style.display = 'none';
     viewDetail.style.display = 'block';
     
-    // 3. Scroll ke atas biar user lihat judulnya
     window.scrollTo(0, 0);
 
-    // 4. Isi data profil
     document.getElementById('judul-stan').innerText = data.nama;
     document.getElementById('nama-stan').innerText = data.nama;
     document.getElementById('desc-stan').innerText = data.desc;
     document.getElementById('img-stan').src = data.gambar;
 
-    // 5. Kosongkan list menu
     const listMakanan = document.getElementById('list-makanan');
     const listMinuman = document.getElementById('list-minuman');
     listMakanan.innerHTML = '';
     listMinuman.innerHTML = '';
 
-    // 6. Masukkan data Makanan
     data.makanan.forEach(item => {
         listMakanan.innerHTML += `
             <div class="m-card">
@@ -109,7 +99,6 @@ function bukaKantin(id) {
         `;
     });
 
-    // 7. Masukkan data Minuman
     data.minuman.forEach(item => {
         listMinuman.innerHTML += `
             <div class="m-card">
@@ -124,7 +113,6 @@ function bukaKantin(id) {
 }
 
 function kembaliKeDaftar() {
-    // Sembunyikan detail, munculkan daftar
     viewDetail.style.display = 'none';
     viewDaftar.style.display = 'block';
     window.scrollTo(0, 0);

@@ -1,4 +1,3 @@
-/* ========== RESET & BASE ========== */
 * {
     margin: 0;
     padding: 0;
@@ -21,7 +20,6 @@ ul { list-style: none; }
     padding: 0 20px;
 }
 
-/* ========== BUTTON (Warna Biru Gelap) ========== */
 .btn {
     display: inline-block;
     padding: 12px 24px;
@@ -56,7 +54,6 @@ ul { list-style: none; }
     color: #0B1E36;
 }
 
-/* ========== NAVBAR ========== */
 .navbar {
     background: rgba(11, 30, 54, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
@@ -125,7 +122,6 @@ ul { list-style: none; }
     transition: all 0.3s;
 }
 
-/* ========== HERO SECTION ========== */
 .hero {
     background: linear-gradient(135deg, #0B1E36, #133E66, #1C5A8A);
     padding: 80px 0 120px;
@@ -215,7 +211,6 @@ ul { list-style: none; }
     border: 2px solid #fff;
 }
 
-/* ========== SECTION TITLE ========== */
 .section-title {
     text-align: center;
     font-size: 2rem;
@@ -231,7 +226,6 @@ ul { list-style: none; }
     font-size: 1rem;
 }
 
-/* ========== TENTANG SECTION ========== */
 .tentang-section {
     padding: 80px 0;
     background: #f4f7fa;
@@ -256,7 +250,6 @@ ul { list-style: none; }
     line-height: 1.7;
 }
 
-/* ========== FOTO BERTUMPUK (INTERAKTIF) ========== */
 .tentang-image-stack {
     flex: 1;
     position: relative;
@@ -284,13 +277,11 @@ ul { list-style: none; }
     object-fit: cover;
 }
 
-/* Posisi Awal Foto Depan */
 .card-depan {
     z-index: 2;
     transform: translateY(0) translateX(-30px) rotate(-3deg);
 }
 
-/* Posisi Awal Foto Belakang */
 .card-belakang {
     z-index: 1;
     transform: translateY(40px) translateX(30px) rotate(3deg);
@@ -301,7 +292,6 @@ ul { list-style: none; }
     box-shadow: 0 15px 40px rgba(0,0,0,0.25);
 }
 
-/* Kelas 'tukar' saat diklik */
 .card-depan.tukar {
     z-index: 1;
     transform: translateY(40px) translateX(30px) rotate(3deg);
@@ -314,13 +304,11 @@ ul { list-style: none; }
     opacity: 1;
 }
 
-/* ========== MENU / KANTIN SECTION ========== */
 .menu-section {
     padding: 80px 0;
     background: #fff;
 }
 
-/* Grid 5 Kolom per baris (Desktop) */
 .menu-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -490,7 +478,6 @@ ul { list-style: none; }
     text-align: center;
 }
 
-/* ========== FOOTER ========== */
 .footer {
     background: #0B1E36;
     color: #fff;
@@ -529,7 +516,6 @@ ul { list-style: none; }
     opacity: 0.6;
 }
 
-/* ========== RESPONSIVE (TABLET & MOBILE) ========== */
 @media (max-width: 992px) {
     .menu-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -540,7 +526,6 @@ ul { list-style: none; }
 }
 
 @media (max-width: 768px) {
-    /* Navbar Mobile */
     .nav-menu {
         position: fixed;
         top: 75px; left: -100%;
@@ -559,7 +544,6 @@ ul { list-style: none; }
     .nav-btn-mobile { display: block; margin-top: 10px; }
     .hamburger { display: flex; }
 
-    /* Hero Mobile */
     .hero { padding: 50px 0 80px; }
     .hero-wrapper {
         flex-direction: column-reverse;
@@ -573,7 +557,6 @@ ul { list-style: none; }
     .circle-2 { width: 100px; height: 100px; bottom: 10px; left: -10px; }
     .hero-badge { right: 0; bottom: 20px; }
 
-    /* Tentang Mobile */
     .tentang-wrapper {
         flex-direction: column;
         text-align: center;
@@ -594,7 +577,6 @@ ul { list-style: none; }
     .card-depan.tukar { transform: translateY(30px) translateX(15px) rotate(3deg); }
     .card-belakang.tukar { transform: translateY(0) translateX(-15px) rotate(-3deg); }
 
-    /* Section & Grid HP */
     .section-title { font-size: 1.6rem; }
     .menu-grid { 
         grid-template-columns: repeat(2, 1fr); 
@@ -602,10 +584,8 @@ ul { list-style: none; }
     }
     .kantin-card img { height: 130px; }
     
-    /* Modal Mobile */
     .modal-menu-list { grid-template-columns: 1fr; }
     .modal-menu-item img { height: 140px; }
     
-    /* Footer */
     .footer-content { grid-template-columns: 1fr; text-align: center; }
 }
