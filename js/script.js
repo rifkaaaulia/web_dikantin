@@ -5,7 +5,6 @@ hamburger.addEventListener('click', function () {
     navMenu.classList.toggle('active');
 });
 
-// Smooth Scroll
 const navLinks = document.querySelectorAll('a[href^="#"]');
 navLinks.forEach(function (link) {
     link.addEventListener('click', function (e) {
@@ -19,7 +18,6 @@ navLinks.forEach(function (link) {
     });
 });
 
-// Data Menu
 const dataMenu = {
     kantin1: { nama: 'Kantin 1', menu: [
         { nama: 'Nasi Goreng Spesial', harga: 'Rp 15.000', foto: 'img/menu-1.jpg' },
@@ -83,7 +81,6 @@ const dataMenu = {
     ]}
 };
 
-// Modal Menu
 const modal = document.getElementById('menuModal');
 const modalClose = document.getElementById('modalClose');
 const modalTitle = document.getElementById('modalTitle');
@@ -132,23 +129,17 @@ if (modal) {
     });
 }
 
-// Ambil elemen foto depan dan belakang
 const fotoDepan = document.getElementById('fotoDepan');
 const fotoBelakang = document.getElementById('fotoBelakang');
 
-// Jika elemen ada di halaman, jalankan fungsinya
 if (fotoDepan && fotoBelakang) {
     
-    // Saat foto depan diklik -> foto depan pindah ke belakang (tukar)
     fotoDepan.addEventListener('click', function() {
-        // Toggle class 'tukar' pada kedua foto
         fotoDepan.classList.toggle('tukar');
         fotoBelakang.classList.toggle('tukar');
     });
 
-    // Saat foto belakang diklik -> foto belakang pindah ke depan (tukar)
     fotoBelakang.addEventListener('click', function() {
-        // Sama, toggle class 'tukar' pada kedua foto
         fotoDepan.classList.toggle('tukar');
         fotoBelakang.classList.toggle('tukar');
     });

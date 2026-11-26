@@ -1,6 +1,11 @@
-.nav-btn-desktop { font-size: 0.85rem; padding: 10px 20px; }
+.nav-btn-desktop { 
+    font-size: 0.85rem; 
+    padding: 10px 20px; 
+}
 
-.nav-btn-mobile { display: none; }
+.nav-btn-mobile { 
+    display: none; 
+}
 
 .hamburger {
     display: none;

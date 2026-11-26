@@ -14,7 +14,10 @@
     padding: 15px 20px;
 }
 
-.logo img { height: 45px; width: auto; }
+.logo img { 
+    height: 45px; 
+    width: auto; 
+}
 
 .nav-menu {
     display: flex;
@@ -60,30 +63,67 @@
     width: 100%; 
 }
 
-.dropdown { position: relative; padding-bottom: 15px; margin-bottom: -15px; }
-.dropdown-content {
-    display: none; position: absolute; top: 100%; left: 0;
-    background: #fff; min-width: 220px; box-shadow: 0 5px 15px rgba(0,0,0,0.15);
-    border-radius: 8px; overflow: hidden;
+.dropdown { 
+    position: relative; 
+    padding-bottom: 15px; 
+    margin-bottom: -15px; 
 }
-.dropdown-content a {
-    display: block; color: #333; padding: 12px 20px;
-    font-size: 0.9rem; border-bottom: none; transition: background 0.2s;
-}
-.dropdown-content a:hover { background: #f0f4f8; color: #1C5A8A; font-weight: 600; }
-.dropdown:hover .dropdown-content { display: block; }
 
-.nav-btn-desktop { font-size: 0.85rem; padding: 10px 20px; }
+.dropdown-content {
+    display: none; 
+    position: absolute; 
+    top: 100%; 
+    left: 0;
+    background: #fff; 
+    min-width: 220px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 8px; 
+    overflow: hidden;
+}
+
+.dropdown-content a {
+    display: block; 
+    color: #333; 
+    padding: 12px 20px;
+    font-size: 0.9rem; 
+    border-bottom: none; 
+    transition: background 0.2s;
+}
+
+.dropdown-content a:hover { 
+    background: #f0f4f8; 
+    color: #1C5A8A; 
+    font-weight: 600; 
+}
+
+.dropdown:hover .dropdown-content { 
+    display: block; 
+}
+
+.nav-btn-desktop { 
+    font-size: 0.85rem; 
+    padding: 10px 20px; 
+}
 
 .nav-btn-mobile { 
     display: none !important; 
 }
 
 .hamburger {
-    display: none; flex-direction: column; gap: 5px;
-    background: none; border: none; cursor: pointer; padding: 5px;
+    display: none; 
+    flex-direction: column; 
+    gap: 5px;
+    background: none; 
+    border: none; 
+    cursor: pointer; 
+    padding: 5px;
 }
+
 .hamburger span {
-    display: block; width: 25px; height: 3px;
-    background: #fff; border-radius: 3px; transition: all 0.3s;
+    display: block; 
+    width: 25px; 
+    height: 3px;
+    background: #fff; 
+    border-radius: 3px; 
+    transition: all 0.3s;
 }
