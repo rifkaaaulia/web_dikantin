@@ -13,30 +13,40 @@
 </head>
 <body>
 
+    <!-- NAVBAR (UDAH DIBENERIN) -->
     <nav class="navbar">
-    <div class="container nav-container">
-        <a href="index.html" class="logo">
-            <img src="img/logo.png" alt="Logo Dikantin">
-        </a>
-        <ul class="nav-menu" id="navMenu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="tentang.html" class="active">Tentang Kami</a></li>
-            <li class="dropdown">
-                <button class="dropdown-btn">Panduan Kantin &#9662;</button>
-                <div class="dropdown-content">
-                    <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
-                    <a href="panduan_login.html">Tata Cara Login</a>
-                </div>
-            </li>
-            <li><a href="menu.html">Menu & Stan</a></li>
-            <li><a href="kontak.html">Kontak & Bantuan</a></li>
-        </ul>
-        <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Pesan Sekarang</a>
-        <button class="hamburger" id="hamburger">
-            <span></span><span></span><span></span>
-        </button>
-    </div>
-</nav>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Dikantin">
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li class="dropdown">
+                    <!-- Panduan Kantin dikasih active -->
+                    <button class="dropdown-btn active">Panduan Kantin &#9662;</button>
+                    <div class="dropdown-content">
+                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                        <a href="panduan_login.html">Tata Cara Login</a>
+                    </div>
+                </li>
+                <li><a href="menu.html">Menu & Stan</a></li>
+                <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                
+                <!-- Tombol Pesan HP -->
+                <li class="nav-btn-mobile">
+                    <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary">Pesan Sekarang</a>
+                </li>
+            </ul>
+            
+            <!-- Tombol Pesan Desktop -->
+            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Pesan Sekarang</a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
 
     <section class="page-section">
         <div class="container">
@@ -88,8 +98,37 @@
     </section>
 
     <footer class="footer">
-        <div class="container"><p>&copy; 2024 Dikantin. All rights reserved.</p></div>
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; 2024 Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="footer-desc">
+                    <p>Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
     </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>
