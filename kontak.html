@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kontak & Bantuan - Dikantin</title>
+    <title>Informasi Kontak - Dikantin</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/konten.css">
@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+    <!-- NAVBAR -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
@@ -39,102 +40,134 @@
         </div>
     </nav>
 
-    <section class="page-section">
-        <div class="container">
-            <h2 class="page-title">Kontak & Bantuan</h2>
-            <p class="page-subtitle">Punya kendala saat memesan? Atau ingin menyampaikan saran? Hubungi kami.</p>
+    <!-- KONTEN UTAMA -->
+    <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-attachment: fixed; position: relative;">
+        
+        <!-- Overlay putih transparan -->
+        <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
 
-            <div class="kontak-wrapper">
-                <div class="kontak-info">
-                    <h3>Hubungi Kami</h3>
-                    <p>Tim support Dikantin siap membantu kamu pada jam operasional kampus.</p>
-                    
+        <!-- Konten di dalam container -->
+        <div class="container" style="position: relative; z-index: 2;">
+            <h2 class="page-title">Kontak & Bantuan</h2>
+            <p class="page-subtitle">Temukan lokasi, jam operasional, dan kontak resmi kami.</p>
+
+            <div class="kantin-wrapper">
+                <!-- Card Info Kafe -->
+                <div class="kafe-card kafe-info">
+                    <h3>Dikantin</h3>
+                    <p>Dikantin adalah tempat makan favorit mahasiswa Polije. Menyediakan berbagai minuman kekinian, kopi, dan camilan ringan dengan suasana nyaman untuk belajar maupun bersantai bersama teman.</p>
+
                     <div class="info-item">
                         <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
-                        <div>
-                            <h4>Alamat</h4>
-                            <p>Jl. Mastrip No. 3/80, Sebelah Gedung </p>
+                        <div class="info-text">
+                            <h4>Alamat Lengkap</h4>
+                            <p>Jl. Mastrip No. 3/80, Politeknik Negeri Jember, Kabupaten Jember, Jawa Timur 68121</p>
                         </div>
                     </div>
-                    
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
+                        <div class="info-text">
+                            <h4>Jam Operasional</h4>
+                            <ul class="jam-list">
+                                <li><span>Senin - Jumat</span><span>07.00 - 17.00</span></li>
+                                <li><span>Sabtu - Minggu</span><span>Libur</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
                     <div class="info-item">
                         <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
-                        <div>
+                        <div class="info-text">
                             <h4>WhatsApp / Telepon</h4>
                             <p>0812-3456-7890</p>
                         </div>
                     </div>
-                    
+
                     <div class="info-item">
                         <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
+                        <div class="info-text">
                             <h4>Email</h4>
-                            <p>support@dikantin.ac.id</p>
+                            <p>kafe@dikantin.ac.id</p>
                         </div>
                     </div>
 
+                    <h4 class="kafe-sosmed-title">Media Sosial</h4>
                     <div class="sosmed-icons">
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
-                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://instagram.com/dikantin" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://tiktok.com/@dikantin" target="_blank" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://youtube.com/@dikantin" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://wa.me/6281234567890" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                     </div>
                 </div>
 
-                <div class="kontak-form">
-                    <h3>Kirim Pesan</h3>
-                    <form action="#" onsubmit="alert('Pesan berhasil dikirim!'); return false;">
-                        <div class="form-group">
-                            <label>Nama Lengkap</label>
-                            <input type="text" placeholder="Masukkan nama kamu" required>
+                <!-- Kolom Kanan: Maps & Survei -->
+                <div style="display: flex; flex-direction: column; gap: 30px;">
+                    
+                    <!-- Card Maps -->
+                    <div class="kafe-card kafe-maps">
+                        <h3>Lokasi di Maps</h3>
+                        <div class="maps-wrapper">
+                            <!-- GANTI LINK DI BAWAH INI DENGAN LINK EMBED (BUKAN SHARE) DARI GOOGLE MAPS KAMU -->
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.377891789196!2d113.72228831478477!3d-8.15769029417886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695d2d4c3b7d7%3A0x8f8f5f8f8f8f8f8f!2sPoliteknik%20Negeri%20Jember!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
                         </div>
-                        <div class="form-group">
-                            <label>Email</label>
-                            <input type="email" placeholder="Masukkan email aktif" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Pesan / Kendala</label>
-                            <textarea rows="4" placeholder="Tuliskan pesan atau kendalamu di sini..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-kirim">
-                            <i class="fa-solid fa-paper-plane" style="margin-right: 8px;"></i> Kirim Pesan
-                        </button>
-                    </form>
+                        <!-- Link share tetap boleh ditaruh di sini untuk tombol "Buka di Google Maps" -->
+                        <a href="https://maps.app.goo.gl/fGKvBgGGXpDX1p9H8" target="_blank" class="maps-link">
+                            <i class="fa-solid fa-map-location-dot"></i> Buka di Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Card Survei Kepuasan -->
+                    <div class="kafe-card kafe-survei">
+                        <h3>Survei Kepuasan</h3>
+                        <p>Bantu kami meningkatkan kualitas layanan dengan mengisi survei singkat berikut. Pendapat Anda sangat berarti bagi kami!</p>
+                        
+                        <!-- Tombol disamakan persis dengan tombol Maps -->
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScbaW1wE94gQnMmvouiGUshj8OxrLj8cr05GQs3ESYcYmO_NQ/viewform" target="_blank" class="maps-link" style="margin-top: 10px;">
+                            <i class="fa-solid fa-clipboard-list"></i> Isi Survei Kepuasan
+                        </a>
+                    </div>
+
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="footer">
-    <div class="container footer-wrapper">
-        
-        <div class="footer-top">
-            <div class="footer-logo">
-                <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+        <div class="container footer-wrapper">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
             </div>
-            <div class="footer-copy">
-                <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="footer-desc">
+                    <p>Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
-
-        <hr class="footer-divider">
-
-        <div class="footer-bottom">
-            <div class="footer-desc">
-                <p>Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
-            </div>
-            <div class="footer-links">
-                <h4>Navigasi</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="tentang.html">Tentang Kami</a></li>
-                    <li><a href="menu.html">Menu & Stan</a></li>
-                    <li><a href="kontak.html">Kontak & Bantuan</a></li>
-                </ul>
-            </div>
-        </div>
-
-    </div>
-</footer>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
