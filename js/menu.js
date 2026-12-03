@@ -2,7 +2,7 @@ const dataKantin = {
     1: {
         nama: "Kantin 1",
         desc: "Menyediakan masakan rumahan dengan cita rasa khas Jawa yang lezat dan murah.",
-        gambar: "img/stan/kantin-1.jpeg",
+        gambar: "img/kantin 1 new.jpeg",
         makanan: [
             { nama: "Nasi Lalapan Ayam Betutu Pedas", harga: "Rp 15.000", foto: "img/menu/kantin-1/nasi-lalapan-ayam-betutu-pedas.jpg" },
             { nama: "Nasi Lalapan Wader", harga: "Rp 13.000", foto: "img/menu/kantin-1/nasi-lalapan-wader.jpg" },
@@ -26,7 +26,7 @@ const dataKantin = {
     2: {
         nama: "Kantin 2",
         desc: "Menyediakan mie ayam, nasi rawon, dan nasi kuning dengan porsi mantap.",
-        gambar: "img/stan/kantin-2.jpeg",
+        gambar: "img/kantin 2 new.jpeg",
         makanan: [
             { nama: "Mie Ayam", harga: "Rp 12.000", foto: "img/menu/kantin-2/mie-ayam.jpg" },
             { nama: "Mie Ayam Solo", harga: "Rp 13.000", foto: "img/menu/kantin-2/mie-ayam-solo.jpg" },
@@ -48,7 +48,7 @@ const dataKantin = {
     3: {
         nama: "Kantin 3",
         desc: "Menyediakan nasi pecel, sayur lodeh, dan aneka lauk rumahan yang lezat.",
-        gambar: "img/stan/kantin-3.jpeg",
+        gambar: "img/kantin 3 new.jpeg",
         makanan: [
             { nama: "Dadar Jagung Sambel", harga: "Rp 8.000", foto: "img/menu/kantin-3/dadar-jagung-sambel.jpg" },
             { nama: "Nasi Pecel Telur", harga: "Rp 12.000", foto: "img/menu/kantin-3/nasi-pecel-telur.jpg" },
@@ -72,7 +72,7 @@ const dataKantin = {
     4: {
         nama: "Kantin 4",
         desc: "Menyediakan aneka macam makanan dan minuman dengan cita rasa rumahan yang lezat dan harga bersahabat.",
-        gambar: "img/stan/kantin-4.jpeg",
+        gambar: "img/kantin 4 new.jpeg",
         makanan: [
             { nama: "Lontong Tahu Tek", harga: "Rp 10.000", foto: "img/menu/kantin-4/lontong-tahu-tek.jpg" },
             { nama: "Nasi Tahu Tek", harga: "Rp 10.000", foto: "img/menu/kantin-4/nasi-tahu-tek.jpg" },
@@ -92,7 +92,7 @@ const dataKantin = {
     5: {
         nama: "Kantin 5",
         desc: "Menyediakan aneka nasi lalapan, ayam geprek, dan cwie mie dengan harga terjangkau.",
-        gambar: "img/stan/kantin-5.jpeg",
+        gambar: "img/kantin 5 new.jpeg",
         makanan: [
             { nama: "Cwie Mie", harga: "Rp 13.000", foto: "img/menu/kantin-5/cwie-mie.jpg" },
             { nama: "Nasi Ayam Geprek", harga: "Rp 14.000", foto: "img/menu/kantin-5/nasi-ayam-geprek.jpg" },
@@ -112,7 +112,7 @@ const dataKantin = {
     6: {
         nama: "Kantin 6",
         desc: "Menyediakan bakmi, nasi goreng, dan kari ayam yang lezat.",
-        gambar: "img/stan/kantin-6.jpeg",
+        gambar: "img/kantin 6 new.jpeg",
         makanan: [
             { nama: "Bakmi Goreng", harga: "Rp 14.000", foto: "img/menu/kantin-6/bakmi-goreng.jpg" },
             { nama: "Bakmi Kuah", harga: "Rp 14.000", foto: "img/menu/kantin-6/bakmi-kuah.jpg" },
@@ -134,7 +134,7 @@ const dataKantin = {
     7: {
         nama: "Kantin 7",
         desc: "Menyediakan aneka lalapan ayam, bakso campur, dan soto daging dengan sambal khas.",
-        gambar: "img/stan/kantin-7.jpeg",
+        gambar: "img/kantin 7 new.jpeg",
         makanan: [
             { nama: "Bakso Campur", harga: "Rp 13.000", foto: "img/menu/kantin-7/bakso-campur.jpg" },
             { nama: "Lalapan Ayam Bakar", harga: "Rp 16.000", foto: "img/menu/kantin-7/lalapan-ayam-bakar.jpg" },
@@ -156,7 +156,7 @@ const dataKantin = {
     8: {
         nama: "Kantin 8",
         desc: "Menyediakan mie hot plate, sate ayam, dan steak dengan porsi puas.",
-        gambar: "img/stan/kantin-8.jpeg",
+        gambar: "img/kantin 8 new.jpeg",
         makanan: [
             { nama: "Mie Hot Plate Seafood", harga: "Rp 16.000", foto: "img/menu/kantin-8/mie-hot-plate-seafood.jpg" },
             { nama: "Mie Hot Plate Jamur", harga: "Rp 15.000", foto: "img/menu/kantin-8/mie-hot-plate-jamur.jpg" },
@@ -175,7 +175,7 @@ const dataKantin = {
     9: {
         nama: "Kantin 9",
         desc: "Menyediakan gado-gado, lalapan, dan sop kikil dengan cita rasa rumahan.",
-        gambar: "img/stan/kantin-9.jpeg",
+        gambar: "img/kantin 9 new.jpeg",
         makanan: [
             { nama: "Gado-Gado", harga: "Rp 12.000", foto: "img/menu/kantin-9/gado-gado.jpg" },
             { nama: "Lalapan Ayam Pedas", harga: "Rp 14.000", foto: "img/menu/kantin-9/lalapan-ayam-pedas.jpg" },
@@ -197,7 +197,7 @@ const dataKantin = {
     10: {
         nama: "Kantin 10",
         desc: "Menyediakan aneka jajanan dan camilan gorengan untuk teman santai di kampus.",
-        gambar: "img/stan/kantin-10.jpeg",
+        gambar: "img/kantin 10 new.jpeg",
         makanan: [
             { nama: "Makaroni Telur (Maklor)", harga: "Rp 10.000", foto: "img/menu/kantin-10/makaroni-telur-maklor.jpg" },
             { nama: "Pentol Tahu Bakar", harga: "Rp 8.000", foto: "img/menu/kantin-10/pentol-tahu-bakar.jpg" },
