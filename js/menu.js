@@ -1,6 +1,3 @@
-// DATA KANTIN
-// Foto menu ada di img/menu/kantin-N/ , foto stan di img/stan/
-// Kalau mau tambah/ganti menu: edit nama, harga, dan nama file foto di bawah.
 const dataKantin = {
     1: {
         nama: "Kantin 1",
