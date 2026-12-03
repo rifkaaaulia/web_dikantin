@@ -211,12 +211,10 @@ const dataKantin = {
 };
 
 
-// MENGAMBIL ELEMEN HTML
 const viewDaftar = document.getElementById("daftar-kantin-view");
 const viewDetail = document.getElementById("detail-stan-view");
 
 
-// FUNGSI MEMBUKA DETAIL KANTIN
 function bukaKantin(id) {
 
     const data = dataKantin[id];
@@ -240,7 +238,6 @@ function bukaKantin(id) {
 }
 
 
-// FUNGSI MENAMPILKAN MENU
 function tampilkanMenu(daftarMenu, idElemen, jenis) {
 
     const tempatMenu = document.getElementById(idElemen);
@@ -269,7 +266,6 @@ function tampilkanMenu(daftarMenu, idElemen, jenis) {
 }
 
 
-// FUNGSI KEMBALI KE DAFTAR KANTIN
 function kembaliKeDaftar() {
 
     viewDetail.style.display = "none";
