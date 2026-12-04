@@ -6,34 +6,35 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (hamburger && navMenu) {
         hamburger.addEventListener("click", function () {
-            navMenu.classList.toggle("active");
-            hamburger.classList.toggle("active");
+            const terbuka = navMenu.classList.toggle("active");
+            hamburger.classList.toggle("active", terbuka);
         });
     }
 
     if (dropdown && dropdownBtn) {
-        dropdownBtn.addEventListener("click", function (e) {
+        dropdownBtn.addEventListener("click", function (event) {
             if (window.innerWidth <= 768) {
-                e.preventDefault();
+                event.preventDefault();
                 dropdown.classList.toggle("open");
             }
         });
     }
 
-    document.addEventListener("click", function (e) {
+    document.addEventListener("click", function (event) {
         if (
             navMenu &&
             hamburger &&
-            !navMenu.contains(e.target) &&
-            !hamburger.contains(e.target)
+            !navMenu.contains(event.target) &&
+            !hamburger.contains(event.target)
         ) {
             navMenu.classList.remove("active");
             hamburger.classList.remove("active");
+            dropdown?.classList.remove("open");
         }
     });
 
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") {
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
             navMenu?.classList.remove("active");
             hamburger?.classList.remove("active");
             dropdown?.classList.remove("open");
