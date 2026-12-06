@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dikantin - Beranda</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/konten.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -31,7 +34,7 @@
                 <li><a href="menu.html">Menu & Stan</a></li>
                 <li><a href="kontak.html">Kontak & Bantuan</a></li>
             </ul>
-            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
+            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
             <button class="hamburger" id="hamburger">
                 <span></span><span></span><span></span>
             </button>
@@ -53,37 +56,275 @@
         </div>
     </section>
 
-    <footer class="footer">
-    <div class="container footer-wrapper">
+    <div class="bg-pattern-wrapper" style="background-image: url('img/bg-food.jpeg'); background-size: 400px; background-repeat: repeat; background-position: center top; position: relative;">
         
-        <div class="footer-top">
-            <div class="footer-logo">
-                <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
-            </div>
-            <div class="footer-copy">
-                <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
-            </div>
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
+
+        <div style="position: relative; z-index: 2;">
+
+            <section style="padding: 80px 0; min-height: auto;">
+                <div class="container tentang-wrapper">
+                    <div class="tentang-text">
+                        <h2 class="page-title" style="text-align: left; margin-bottom: 20px;">Tentang Dikantin</h2>
+                        <p>Dikantin adalah platform informasi kuliner kampus Politeknik Negeri Jember (Polije) yang memudahkan mahasiswa melihat daftar menu dan memilih kantin favorit.</p>
+                        <p>Website ini murni sebagai <strong>profil visual</strong>. Untuk memesan, kamu akan langsung diarahkan ke aplikasi kantin mobile kami.</p>
+                        <a href="#" class="btn btn-primary" style="background-color: #1e3a8a; color: white; margin-top: 10px;">Kunjungi Kantin Mobile</a>
+                    </div>
+                    <div class="tentang-image-stack">
+                        <div class="stack-card card-belakang" id="fotoBelakang">
+                            <img src="img/suasana kantin 1.jpeg" alt="Suasana Kantin 1">
+                        </div>
+                        <div class="stack-card card-depan" id="fotoDepan">
+                            <img src="img/suasanakantin_2.jpeg" alt="Suasana Kantin 2">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" style="padding: 60px 0; min-height: auto;">
+                <div class="container">
+                    <h2 class="page-title">Panduan Pesan & Transaksi</h2>
+                    <p class="page-subtitle">Ikuti langkah mudah berikut untuk memesan makanan favoritmu di aplikasi Dikantin.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-number">1</div>
+                            <div class="timeline-content">
+                                <h3>Pilih Kantin & Menu</h3>
+                                <p>Buka aplikasi, pilih stan kantin yang kamu inginkan, lalu tambahkan makanan atau minuman ke dalam keranjang pesanan.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">2</div>
+                            <div class="timeline-content">
+                                <h3>Checkout Pesanan</h3>
+                                <p>Buka keranjang belanja, periksa kembali pesananmu, lalu klik tombol "Checkout" atau "Pesan Sekarang".</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">3</div>
+                            <div class="timeline-content">
+                                <h3>Pilih Metode Pembayaran</h3>
+                                <p>Pilih metode pembayaran yang tersedia (Tunai / Cash di kantin atau via QRIS/E-Wallet jika disupport).</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">4</div>
+                            <div class="timeline-content">
+                                <h3>Lakukan Pembayaran</h3>
+                                <p>Jika memilih QRIS/E-Wallet, selesaikan pembayaran sesuai instruksi. Jika memilih tunai, kamu bisa langsung menuju stan kantin.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">5</div>
+                            <div class="timeline-content">
+                                <h3>Ambil Pesanan</h3>
+                                <p>Setelah status pesanan selesai, tunjukkan bukti pesanan (struk digital) ke kasir/pelayan kantin untuk mengambil makananmu.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" style="padding: 60px 0; min-height: auto;">
+                <div class="container">
+                    <h2 class="page-title">Tata Cara Login</h2>
+                    <p class="page-subtitle">Belum punya akun atau lupa cara masuk? Simak panduannya di bawah ini.</p>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-number">1</div>
+                            <div class="timeline-content">
+                                <h3>Buka Aplikasi Dikantin</h3>
+                                <p>Pastikan aplikasi sudah terinstal di HP kamu. Buka aplikasi dan tunggu hingga halaman utama muncul.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">2</div>
+                            <div class="timeline-content">
+                                <h3>Pilih Menu Masuk (Login)</h3>
+                                <p>Jika belum punya akun, klik tombol "Daftar" terlebih dahulu. Jika sudah punya, klik tombol "Masuk".</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">3</div>
+                            <div class="timeline-content">
+                                <h3>Masukkan Data Akun</h3>
+                                <p>Masukkan alamat email kampus atau nomor HP yang sudah terdaftar, beserta password kamu.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-number">4</div>
+                            <div class="timeline-content">
+                                <h3>Selesai</h3>
+                                <p>Klik tombol "Login" dan kamu akan diarahkan ke halaman utama aplikasi. Kamu sudah bisa mulai memesan!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" style="padding: 60px 0; min-height: auto;">
+                <div class="container">
+                    <h2 class="page-title">Pilih Stan Kantin</h2>
+                    <p class="page-subtitle">Klik salah satu kantin di bawah ini untuk melihat profil dan menu lengkapnya.</p>
+
+                    <div class="menu-grid" style="grid-template-columns: repeat(5, 1fr);">
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_1.jpeg" alt="Kantin 1">
+                            <div class="card-body"><h3>Kantin 1</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_2.jpeg" alt="Kantin 2">
+                            <div class="card-body"><h3>Kantin 2</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_3.jpeg" alt="Kantin 3">
+                            <div class="card-body"><h3>Kantin 3</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_4.jpeg" alt="Kantin 4">
+                            <div class="card-body"><h3>Kantin 4</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_5.jpeg" alt="Kantin 5">
+                            <div class="card-body"><h3>Kantin 5</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_6.jpeg" alt="Kantin 6">
+                            <div class="card-body"><h3>Kantin 6</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_7.jpeg" alt="Kantin 7">
+                            <div class="card-body"><h3>Kantin 7</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_8.jpeg" alt="Kantin 8">
+                            <div class="card-body"><h3>Kantin 8</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_9.jpeg" alt="Kantin 9">
+                            <div class="card-body"><h3>Kantin 9</h3></div>
+                        </div>
+                        <div class="kantin-card" onclick="window.location.href='menu.html'">
+                            <img src="img/stan/kantin_10.jpeg" alt="Kantin 10">
+                            <div class="card-body"><h3>Kantin 10</h3></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-section" style="padding: 60px 0; min-height: auto;">
+                <div class="container">
+                    <h2 class="page-title">Kontak & Bantuan</h2>
+                    <p class="page-subtitle">Temukan lokasi, jam operasional, dan kontak resmi kami.</p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start;">
+
+                        <div class="kafe-card kafe-info" style="height: 100%;">
+                            <h3>Dikantin</h3>
+                            <p>Dikantin adalah tempat makan favorit mahasiswa Polije. Menyediakan berbagai minuman kekinian, kopi, dan camilan ringan dengan suasana nyaman untuk belajar maupun bersantai bersama teman.</p>
+
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-text">
+                                    <h4>Alamat Lengkap</h4>
+                                    <p>Jl. Mastrip No. 3/80, Politeknik Negeri Jember, Kabupaten Jember, Jawa Timur 68121</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
+                                <div class="info-text">
+                                    <h4>Jam Operasional</h4>
+                                    <ul class="jam-list">
+                                        <li><span>Senin - Jumat</span><span>07.00 - 17.00</span></li>
+                                        <li><span>Sabtu - Minggu</span><span>Libur</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-text">
+                                    <h4>Telepon</h4>
+                                    <p>(0331) 333 533</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-text">
+                                    <h4>Email</h4>
+                                    <p>dikantin@polije.ac.id</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 20px;">
+                            
+                            <div class="kafe-card kafe-maps">
+                                <h3>Lokasi di Maps</h3>
+                                <div class="maps-wrapper" style="margin-bottom: 15px;">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.377891789196!2d113.72228831478477!3d-8.15769029417886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695d2d4c3b7d7%3A0x8f8f5f8f8f8f8f8f!2sPoliteknik%20Negeri%20Jember!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                                        allowfullscreen=""
+                                        loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"
+                                        style="width: 100%; height: 200px; border-radius: 12px; border: none;">
+                                    </iframe>
+                                </div>
+                                <a href="https://maps.app.goo.gl/fGKvBgGGXpDX1p9H8" target="_blank" class="maps-link">
+                                    <i class="fa-solid fa-map-location-dot"></i> Buka di Google Maps
+                                </a>
+                            </div>
+
+                            <div class="kafe-card kafe-survei">
+                                <h3>Survei Kepuasan</h3>
+                                <p>Bantu kami meningkatkan kualitas layanan dengan mengisi survei singkat berikut. Pendapat Anda sangat berarti bagi kami!</p>
+                                <a href="https://docs.google.com/forms/d/e/1FAIpQLScbaW1wE94gQnMmvouiGUshj8OxrLj8cr05GQs3ESYcYmO_NQ/viewform" class="maps-link" style="margin-top: 10px;">
+                                    <i class="fa-solid fa-clipboard-list"></i> Isi Survei Kepuasan
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
         </div>
-
-        <hr class="footer-divider">
-
-        <div class="footer-bottom">
-            <div class="footer-desc">
-                <p>Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
-            </div>
-            <div class="footer-links">
-                <h4>Navigasi</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="tentang.html">Tentang Kami</a></li>
-                    <li><a href="menu.html">Menu & Stan</a></li>
-                    <li><a href="kontak.html">Kontak & Bantuan</a></li>
-                </ul>
-            </div>
-        </div>
-
     </div>
-</footer>
+
+    <footer class="footer" style="border-top: none; box-shadow: none;">
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
 
     <script src="js/script.js"></script>
     <script src="js/responsive-navbar.js"></script>

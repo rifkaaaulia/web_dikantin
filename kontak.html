@@ -40,7 +40,7 @@
         </div>
     </nav>
 
-    <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-attachment: fixed; position: relative;">
+    <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-size: 400px; position: relative;">
 
         <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
 
@@ -127,9 +127,10 @@
         </div>
     </section>
 
-    <footer class="footer">
+    <footer class="footer" style="border-top: none; box-shadow: none;">
         <div class="container footer-wrapper">
-            <div class="footer-top">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
                 <div class="footer-logo">
                     <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
                 </div>
@@ -138,21 +139,24 @@
                 </div>
             </div>
 
-            <hr class="footer-divider">
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
 
-            <div class="footer-bottom">
-                <div class="footer-desc">
-                    <p>Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
                 </div>
-                <div class="footer-links">
-                    <h4>Navigasi</h4>
-                    <ul>
+                
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="tentang.html">Tentang Kami</a></li>
                         <li><a href="menu.html">Menu & Stan</a></li>
                         <li><a href="kontak.html">Kontak & Bantuan</a></li>
                     </ul>
                 </div>
+
             </div>
         </div>
     </footer>

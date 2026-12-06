@@ -94,19 +94,13 @@
 }
 
 @media (max-width: 768px) {
-    .footer-top {
-        flex-direction: column;
-        text-align: center;
-        gap: 15px;
-    }
-    
     .footer-bottom {
-        flex-direction: column;
+        grid-template-columns: 1fr !important;
         text-align: center;
-        gap: 30px;
+        gap: 20px !important;
     }
-    
-    .footer-links {
-        text-align: center;
+    .footer-contact ul {
+        padding: 0;
+        list-style: none;
     }
 }

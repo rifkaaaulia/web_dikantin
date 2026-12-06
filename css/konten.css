@@ -397,6 +397,7 @@
     display: flex;
     justify-content: space-between;
     padding: 5px 0;
+    gap: 40px;
     font-size: 14px;
     color: #666;
     border-bottom: 1px dashed #eee;
@@ -443,7 +444,6 @@
     transform: translateY(-3px);
 }
 
-/* Maps */
 .kafe-maps {
     display: flex;
     flex-direction: column;
