@@ -12,7 +12,6 @@ const dataKantin = {
             { nama: "Nasi Soto Babat", harga: "Rp 14.000", foto: "img/menu/kantin-1/nasi-soto-babat.jpg" },
             { nama: "Nasi Ayam Goreng Kremes", harga: "Rp 15.000", foto: "img/menu/kantin-1/nasi-ayam-goreng-kremes.jpg" },
             { nama: "Tahu Telur Banyuwangi", harga: "Rp 10.000", foto: "img/menu/kantin-1/tahu-telur-banyuwangi.jpg" },
-            { nama: "Telur Ceplok", harga: "Rp 6.000", foto: "img/menu/kantin-1/telur-ceplok.jpg" }
         ],
         minuman: [
             { nama: "Es Jeruk / Jeruk Hangat", harga: "Rp 6.000", foto: "img/menu/minuman/es-jeruk.jpg" },
