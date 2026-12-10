@@ -83,7 +83,7 @@
 
 .dropdown-content a {
     display: block; 
-    color: #333; 
+    color: #214262 !important;
     padding: 12px 20px;
     font-size: 0.9rem; 
     border-bottom: none; 
